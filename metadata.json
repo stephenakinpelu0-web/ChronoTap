@@ -1,0 +1,6 @@
+{
+  "name": "ChronoTap",
+  "description": "Precision exact-time tap scheduler with draggable reticle and SNTP clock sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
